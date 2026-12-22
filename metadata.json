@@ -1,0 +1,6 @@
+{
+  "name": "Funny Vibe",
+  "description": "Connect, share photos and short videos, laugh, and discover with friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
